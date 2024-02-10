@@ -1,4 +1,5 @@
 For Chrome see https://support.google.com/docs/thread/1873663/collecting-console-logs-chrome-browser-only?hl=en 
+
 For Frefox :
 
 1. In Firefox, click > More Tools > Web Developer Tools.

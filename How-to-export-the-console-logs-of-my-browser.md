@@ -10,12 +10,3 @@ Note: To capture XMLHttpRequests, click XHR.
 6. Leave the console open and perform the steps that reproduce the issue.
 7. Right-click any line and select Save all Messages to File.
 8. Save the file.
-
-
-**Screenshots**
-If applicable, add screenshots to help explain your problem.
-
-**Desktop (please complete the following information):**
- - OS: [e.g. iOS]
- - Browser [e.g. chrome, safari]
- - Version [e.g. 22]

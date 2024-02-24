@@ -1,3 +1,5 @@
+**Debug logs must be checked in !**
+
 For Chrome see https://support.google.com/docs/thread/1873663/collecting-console-logs-chrome-browser-only?hl=en 
 
 For Frefox :
